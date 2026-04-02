@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "whatdidyouexpect",
+  "version": "${version}",
+  "name": "WhatDidYouExpect",
+  "description": "Every chest is a gamble. OP loot, dirt, or skeletons. Good luck.",
+  "authors": [
+    "riths"
+  ],
+  "contact": {
+    "homepage": "",
+    "sources": ""
+  },
+  "license": "MIT",
+  "icon": "assets/whatdidyouexpect/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "whatdidyouexpect.WhatDidYouExpect"
+    ],
+    "client": [
+      "whatdidyouexpect.WhatDidYouExpectClient"
+    ]
+  },
+  "mixins": [
+    "whatdidyouexpect.mixins.json",
+    {
+      "config": "whatdidyouexpect.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.6",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
